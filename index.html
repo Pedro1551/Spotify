@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SENAI - Curso Spotify</title>
+  <link rel="stylesheet" href="css.css" />
+<link rel="icon" href="assets/spotify.ico" type="image/x-icon">
+
+
+</head>
+<body>
+  <div class="intro-container">
+     <img src="assets/senai-logo.png" alt="Logo SENAI" class="logo-senai-index"/>
+    <h1>Bem-vindo ao curso!</h1>
+    <p>Você vai aprender como criar uma playlist temática no Spotify.</p>
+
+    <div class="botoes-plataforma">
+      <button class="fade-link" onclick="fadeAndRedirect('pc.html')">Iniciar</button>
+
+    
+    </div>
+  </div>
+  <script>
+  function fadeAndRedirect(url) {
+    document.body.classList.add('fade-out');
+    setTimeout(() => {
+      window.location.href = url;
+    }, 500); // Espera 0.5s para o fade antes de redirecionar
+  }
+</script>
+
+</body>
+</html>

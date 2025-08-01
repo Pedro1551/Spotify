@@ -1,0 +1,375 @@
+/* Base */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+
+ 
+}
+
+header, footer {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+.section {
+  margin-bottom: 40px;
+  padding: 10px;
+}
+
+button {
+  background-color: #1db954;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 100%;
+  max-width: 400px;
+}
+
+button:hover {
+  background-color: #17a64b;
+}
+
+.zoomable {
+  width: 50%;
+  max-width: 50%;
+  height: auto;
+  transition: transform 0.3s ease;
+  cursor: zoom-in;
+}
+
+.zoomable:hover {
+  transform: scale(1.1);
+}
+
+.quiz {
+  margin-top: 20px;
+}
+
+.quiz p {
+  margin-bottom: 8px;
+}
+
+.quiz button {
+  display: block;
+  margin: 6px auto;
+}
+
+.feedback {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Vídeo */
+video {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+  button {
+    font-size: 1.1em;
+  }
+
+  .section {
+    padding: 20px 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5em;
+  }
+
+  h2 {
+    font-size: 1.2em;
+  }
+
+  .capa {
+    width: 100px;
+  }
+}
+
+/* Background animado estilo Spotify */
+body {
+  background: linear-gradient(-45deg, #1db954, #3b3054, #121212, #23d997);
+  background-size: 400% 400%;
+  animation: gradientSpotify 15s ease infinite;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+@keyframes gradientSpotify {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.section {
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.cabecalho {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.titulo-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logo-senai {
+  width: 350px;
+  height: 70px;
+  border-radius: 12px;
+  animation: glow 4s ease-in-out infinite;
+  background: linear-gradient(45deg, #1db954, #23d997, #1db954);
+  background-size: 200% 200%;
+  padding: 6px;
+  object-fit: contain;
+}
+
+.logo-senai-index {
+  width: 300px;
+  height: 70px;
+  border-radius: 12px;
+  animation: glow 4s ease-in-out infinite;
+  background: linear-gradient(45deg, #1db954, #23d997, #1db954);
+  background-size: 200% 200%;
+  padding: 6px;
+  object-fit: contain;
+}
+
+@keyframes glow {
+  0% {
+    filter: drop-shadow(0 0 4px #1db954);
+    background-position: 0% 50%;
+  }
+  50% {
+    filter: drop-shadow(0 0 10px #23d997);
+    background-position: 100% 50%;
+  }
+  100% {
+    filter: drop-shadow(0 0 4px #1db954);
+    background-position: 0% 50%;
+  }
+}
+
+.intro-container {
+  text-align: center;
+  margin-top: 15vh;
+  padding: 20px;
+  animation: fadeIn 1s ease;
+}
+
+.botoes-plataforma {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.botoes-plataforma button {
+  width: 220px;
+  padding: 14px;
+  font-size: 1.1em;
+  border-radius: 8px;
+  background-color: #1db954;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.botoes-plataforma button:hover {
+  background-color: #17a64b;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+    .step-card {
+      background: #222;
+      border-radius: 8px;
+      padding: 20px;
+      max-width: 900px;
+      width: 90%;
+      margin: 20px auto;
+    }
+
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-header .icon {
+      font-size: 24px;
+    }
+
+    .step-title {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .btn-toggle {
+      background-color: #333;
+      color: white;
+      border: 2px solid #1db954;
+      border-radius: 6px;
+      padding: 10px 15px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-top: 15px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      width: 100%;
+    }
+
+    .btn-toggle:hover,
+    .btn-toggle.active {
+      background-color: #1db954;
+      color: black;
+    }
+
+    .details {
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      transition: max-height 0.5s ease, opacity 0.5s ease, padding 0.5s ease;
+      background: #333;
+      border-radius: 6px;
+      margin-top: 15px;
+      padding: 0 15px;
+    }
+
+    .details.show {
+      max-height: 500px;
+      opacity: 1;
+      padding: 15px;
+    }
+
+    .details ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .details li {
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .details li::before {
+      content: "✅";
+      color: #1db954;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      color: #aaa;
+    }
+.image-container {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.5s ease, opacity 0.5s ease, padding 0.5s ease;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.image-container.show {
+  max-height: 1000px; /* valor alto para acomodar a imagem */
+  opacity: 1;
+  padding: 10px 0;
+}
+
+.image-container img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.btn-toggle1 {
+      background-color: #333;
+      color: white;
+      border: 2px solid #1db954;
+      border-radius: 6px;
+      padding: 10px 15px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-top: 15px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      width: 100%;
+    }
+
+   .image-container img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.4s ease;
+  cursor: zoom-in;
+}
+
+.image-container img.zoomed {
+  transform: scale(2); /* ou ajuste conforme o efeito desejado */
+  cursor: zoom-out;
+  z-index: 999;
+  position: relative;
+}
+
+body {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+body.fade-out {
+  opacity: 0;
+}
+
+.btn-toggle2 {
+      background-color: #1db954;
+      color: white;
+      border: 2px solid #333;
+      border-radius: 6px;
+      padding: 10px 15px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-top: 15px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      width: 100%;
+    }

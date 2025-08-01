@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Curso Spotify - Desktop</title>
+  <link rel="stylesheet" href="css.css" />
+  <link rel="icon" href="assets/spotify.ico" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <img src="assets/senai-logo.png" alt="Logo SENAI" class="logo-senai" />
+    <h1>Como criar uma playlist temática no Spotify</h1>
+  </header>
+
+  <main>
+    <!-- Passo 1 -->
+    <section class="section">
+      <div class="step-card">
+        <div class="step-header">
+          <div class="icon">🎵</div>
+          <div>
+            <div class="step-number">Passo 1</div>
+            <div class="step-title">Abra o Spotify</div>
+            <div class="step-desc">Acesse sua conta no Spotify Web Player ou aplicativo mobile</div>
+          </div>
+        </div>
+
+        <button class="btn-toggle">Ver detalhes</button>
+        <div class="details">
+          <ul>
+            <li>Faça login na sua conta Spotify</li>
+            <li>Certifique-se de ter conexão com internet</li>
+            <li>Verifique se sua conta está ativa</li>
+            <li>Prepare-se para descobrir novas músicas</li>
+          </ul>
+        </div>
+
+        <button class="btn-toggle1">Ver imagem</button>
+        <div class="image-container">
+          <img src="assets/zoom_interface.png" alt="Imagem do Passo 1" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Passo 2 -->
+    <section class="section">
+      <div class="step-card">
+        <div class="step-header">
+          <div class="icon">🎧</div>
+          <div>
+            <div class="step-number">Passo 2</div>
+            <div class="step-title">Escolha um tema</div>
+            <div class="step-desc">Defina o estilo da playlist: estudo, festa, relaxar…</div>
+          </div>
+        </div>
+        <button class="btn-toggle">Ver detalhes</button>
+        <div class="details">
+          <ul>
+            <li>Pense na ocasião de uso</li>
+            <li>Selecione estilos musicais condizentes</li>
+            <li>Use emojis para ilustrar</li>
+            <li>Tenha coesão no clima da playlist</li>
+          </ul>
+        </div>
+        <button class="btn-toggle1">Ver imagem</button>
+        <div class="image-container">
+          <img src="assets/img2.png" alt="Imagem do Passo 1" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Passo 3 -->
+    <section class="section">
+      <div class="step-card">
+        <div class="step-header">
+          <div class="icon">🖼️</div>
+          <div>
+            <div class="step-number">Passo 3</div>
+            <div class="step-title">Escolha uma capa</div>
+            <div class="step-desc">Use uma imagem coerente com o tema da playlist</div>
+          </div>
+        </div>
+        <button class="btn-toggle">Ver detalhes</button>
+        <div class="details">
+          <ul>
+            <li>Use apps como Canva ou Adobe Express</li>
+            <li>Combine cores e estética com o tema</li>
+            <li>Evite imagens genéricas</li>
+          </ul>
+        </div>
+        <button class="btn-toggle1">Ver imagem</button>
+        <div class="image-container">
+          <img src="assets/img3.png" alt="Imagem do Passo 1" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Passo 4 -->
+    <section class="section">
+      <div class="step-card">
+        <div class="step-header">
+          <div class="icon">✍️</div>
+          <div>
+            <div class="step-number">Passo 4</div>
+            <div class="step-title">Nome e descrição</div>
+            <div class="step-desc">Dê um nome criativo e adicione uma descrição</div>
+          </div>
+        </div>
+        <button class="btn-toggle">Ver detalhes</button>
+        <div class="details">
+          <ul>
+            <li>Nome objetivo e criativo</li>
+            <li>Descrição curta sobre o clima da playlist</li>
+            <li>Exemplo: “Trilhas suaves para estudar”</li>
+          </ul>
+        </div>
+        <button class="btn-toggle1">Ver imagem</button>
+        <div class="image-container">
+          <img src="assets/img4.png" alt="Imagem do Passo 1" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Vídeo -->
+   <section class="section">
+  <h2>Vídeo demonstrativo</h2>
+  <video controls width="60%" aria-label="Vídeo explicativo">
+    <source src="assets/video2.mp4" type="video/mp4" />
+ 
+  </video>
+</section>
+
+
+    <!-- Quiz -->
+    <section class="section">
+      <h2>Teste seus conhecimentos</h2>
+      <div class="quiz">
+        <p>Qual é a primeira etapa ao criar uma playlist temática?</p>
+        <button onclick="responder(1, false)">Adicionar músicas aleatórias</button>
+        <button onclick="responder(1, true)">Escolher o tema da playlist</button>
+        <button onclick="responder(1, false)">Compartilhar com amigos</button>
+        <p id="feedback1" class="feedback"></p>
+      </div>
+       <div class="quiz">
+        <p>Como escolher um estilo de música?</p>
+        <button onclick="responder(0, false)">Escolher de forma aleatória</button>
+        <button onclick="responder(0, false)">Escolher estilos que não gosto</button>
+        <button onclick="responder(0, true)">Pensando no tema, estilo, e ocasião</button>
+        <p id="feedback0" class="feedback"></p>
+      </div>
+      <div class="quiz">
+        <p>É importante escolher uma capa para a playlist?.</p>
+        <button onclick="responder(2, true)">Verdadeiro</button>
+        <button onclick="responder(2, false)">Falso</button>
+        <p id="feedback2" class="feedback"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Curso Autoinstrucional | SENAI</p>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll('.btn-toggle').forEach(button => {
+        button.addEventListener('click', () => {
+          const card = button.closest('.step-card');
+          const details = card.querySelector('.details');
+          const isVisible = details.classList.contains('show');
+
+          if (isVisible) {
+            details.classList.remove('show');
+            button.textContent = 'Ver detalhes';
+            button.classList.remove('active');
+          } else {
+            details.classList.add('show');
+            button.textContent = 'Ocultar detalhes';
+            button.classList.add('active');
+          }
+        });
+      });
+
+      document.querySelectorAll('.btn-toggle1').forEach(button => {
+        button.addEventListener('click', () => {
+          const card = button.closest('.step-card');
+          const imageContainer = card.querySelector('.image-container');
+          const isVisible = imageContainer.classList.contains('show');
+
+          if (isVisible) {
+            imageContainer.classList.remove('show');
+            button.textContent = 'Ver imagem';
+            button.classList.remove('active');
+          } else {
+            imageContainer.classList.add('show');
+            button.textContent = 'Ocultar imagem';
+            button.classList.add('active');
+          }
+        });
+      });
+    });
+
+    function responder(pergunta, correto) {
+      const feedback = document.getElementById(`feedback${pergunta}`);
+      if (feedback) {
+        feedback.textContent = correto ? "✅ Resposta correta!" : "❌ Resposta incorreta.";
+        feedback.style.color = correto ? "lightgreen" : "salmon";
+      }
+    }
+  </script>
+
+  <script>
+  document.querySelectorAll(".image-container img").forEach(img => {
+    img.addEventListener("click", () => {
+      img.classList.toggle("zoomed");
+    });
+  });
+</script>
+
+</body>
+</html>
